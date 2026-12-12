@@ -1,6 +1,6 @@
 {
   "sourceCommit": "59867d1feb9c489fd92a59706088e57a957dd978",
-  "reviewDate": "2026-10-17",
+  "reviewDate": "2026-12-12",
   "canonicalOrigin": "https://victoryglobalmaterials.com",
   "company": {
     "name": "Victory Global Materials",
@@ -8,8 +8,8 @@
     "telephone": "+86 18664333510",
     "telephoneUri": "tel:+8618664333510",
     "wechat": "+86 18664333510",
-    "whatsapp": "+65 89736956",
-    "whatsappUrl": "https://wa.me/6589736956",
+    "whatsapp": "+65 8525 9379",
+    "whatsappUrl": "https://wa.me/6585259379",
     "logo": "assets/img_c15bacb038.png",
     "address": "1703B-04, Dabaihui Plaza, Futian District, Shenzhen, Guangdong, China"
   },
@@ -852,13 +852,14 @@
   "positioning": {
     "region": "Southeast Asia",
     "priorityMarkets": [
+      "Vietnam",
       "Malaysia",
       "Singapore"
     ],
     "businessModel": "Independent trading company registered in China",
-    "description": "Victory Global Materials is an independent trading company registered in China, developing pipes and fittings sourcing for Southeast Asia projects, with a focus on Malaysia and Singapore.",
-    "homeTitle": "Pipes & Fittings for Southeast Asia | Victory Global",
-    "homeDescription": "Discuss China-sourced PVC-U, HDPE and stainless steel pipes and fittings for Southeast Asia projects. Malaysia and Singapore enquiries; documents and delivery reviewed before quotation."
+    "description": "Victory Global Materials is a China-registered independent trading company and distributor of LESSO Vietnam, focusing on pipe and fitting procurement for projects in Vietnam.",
+    "homeTitle": "LESSO PVC & HDPE Pipes for Vietnam Projects | Victory Global",
+    "homeDescription": "LESSO Vietnam distributor for project enquiries in Ho Chi Minh City and Vietnam. Request PVC, HDPE and fitting quotations based on specifications and quantities."
   },
   "manufacturers": [
     {
@@ -872,14 +873,57 @@
   ],
   "markets": [
     {
+      "key": "vietnam",
+      "name": "Vietnam",
+      "slug": "vietnam",
+      "title": "Vietnam Pipe & Fitting Procurement | Victory Global",
+      "description": "LESSO Vietnam distribution and project pipe sourcing for Ho Chi Minh City and Vietnam. Request a reviewed PVC and HDPE quotation.",
+      "heading": "Pipe procurement for projects in Vietnam",
+      "eyebrow": "Vietnam · Ho Chi Minh City",
+      "intro": "Victory Global Materials is a distributor of LESSO Vietnam and a China-registered independent trading company. We focus on PVC-U and HDPE requirements for Vietnamese construction and infrastructure projects, with other materials available for sourcing review.",
+      "focusHeading": "Request a project quotation",
+      "focus": [
+        "Share the project application, product, dimensions, grade, pressure or ring stiffness class, quantity and connection method.",
+        "Identify the actual purchasing company, delivery city and required date.",
+        "Ask us to confirm the selected LESSO range and purchasing route before placing an order."
+      ],
+      "documentsHeading": "Product documentation",
+      "documents": [
+        "Request the catalogue and technical datasheet for the selected configuration.",
+        "Identify the project specification, applicable local requirements and any certificates or test reports required.",
+        "Confirm whether CO/CQ or other shipment documentation is needed; availability and applicability are checked for the actual order."
+      ],
+      "deliveryHeading": "Delivery and commercial scope",
+      "delivery": [
+        "Discuss local supply or cross-border sourcing according to the selected product.",
+        "Confirm packaging, lead time, importer where relevant, applicable charges and delivery responsibilities.",
+        "Agree the written quotation, payment schedule and delivery scope before committing."
+      ],
+      "questions": [
+        {
+          "question": "Can I request LESSO pipes for a project in Ho Chi Minh City?",
+          "answer": "Yes. Send the required sizes, quantities, application and delivery location so our team can review the quotation."
+        },
+        {
+          "question": "Can I request technical documents before ordering?",
+          "answer": "Yes. Identify the proposed product and the evidence your project requires; we will check availability for the selected model."
+        },
+        {
+          "question": "Do you have stock in Ho Chi Minh City?",
+          "answer": "Stock, supply route and delivery timing are confirmed for each quotation. No local warehouse or inventory is advertised."
+        }
+      ],
+      "cta": "Request a Vietnam project quotation"
+    },
+    {
       "key": "malaysia",
       "name": "Malaysia",
       "slug": "malaysia",
       "title": "Malaysia Pipe Sourcing Enquiries | Victory Global",
       "description": "Pipe and fitting sourcing enquiries for Malaysia, starting with Johor. Review application, specifications, documents and destination before a quotation.",
       "heading": "Pipe sourcing enquiries for Malaysia",
-      "eyebrow": "Malaysia · Johor focus",
-      "intro": "Victory Global Materials is developing its Malaysia business with an initial focus on contractors and project procurement teams in Johor. We are an independent trading company registered in China; products, documents and delivery requirements are reviewed for each enquiry.",
+      "eyebrow": "Malaysia · Johor enquiries",
+      "intro": "Victory Global Materials is developing its Malaysia business with a secondary market focus on contractors and project procurement teams in Johor. We are an independent trading company registered in China; products, documents and delivery requirements are reviewed for each enquiry.",
       "focusHeading": "Start with the actual procurement requirement",
       "focus": [
         "Tell us whether you are buying for a contractor, subcontractor, project owner or distributor, and which company will place the order.",
@@ -901,7 +945,7 @@
       "questions": [
         {
           "question": "Can I enquire about a project outside Johor?",
-          "answer": "Yes. Include the Malaysian destination and project requirements. Johor is the initial development focus; supply and transport feasibility are reviewed for the actual enquiry."
+          "answer": "Yes. Include the Malaysian destination and requirements; supply and transport feasibility are reviewed for the actual enquiry."
         },
         {
           "question": "Can you supply through a Malaysian company?",

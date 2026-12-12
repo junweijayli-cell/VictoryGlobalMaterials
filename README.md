@@ -2,9 +2,9 @@
 
 Static website at https://victoryglobalmaterials.com, published by the existing GitHub Pages deployment from `main` and the repository root.
 
-The site introduces China-based independent sourcing for Southeast Asia projects, highlighting Malaysia and Singapore. It includes ten English product-family pages, two market guides, and English, Vietnamese and Chinese homepage controls. Specifications are catalogue references, not blanket destination approvals.
+The site introduces Victory as a China-registered independent trading company and distributor of LESSO Vietnam, with Vietnam and Ho Chi Minh City as the primary market. Malaysia and Singapore remain secondary markets. The existing ten English product pages are retained; Vietnamese pages include five priority product guides, a market guide, a LESSO distribution page and four procurement articles. Specifications are catalogue references and are confirmed for each enquiry.
 
-WhatsApp: +65 89736956. Telephone and WeChat: +86 18664333510.
+WhatsApp: +65 8525 9379. Telephone and WeChat: +86 18664333510.
 
 ## Maintenance
 
@@ -19,6 +19,6 @@ The optional check uses Python and BeautifulSoup. It checks public pages, intern
 
 GitHub Pages excludes `_source` and maintenance files through `_config.yml`. Local beta review notes, internal business planning and test screenshots are not included in the production release.
 
-The enquiry form uses the existing FormSubmit recipient `info@victory-global.cn` and redirects to the custom-domain thank-you page. The existing analytics property is initialized only on the production domain. The thank-you page remains noindex; public product and market pages are included in the sitemap.
+Both enquiry forms use the existing FormSubmit recipient `info@victory-global.cn` and redirect to the custom-domain thank-you page. The existing analytics property is initialized only on the production domain; events record contact clicks, form submission and confirmation page visits without sending form data. The thank-you page remains noindex; indexable pages are included in the sitemap. Reciprocal hreflang links connect the English and Vietnamese equivalents.
 
-No prices, stock promises, authorization, model-specific certifications or regional delivery track record are inferred from catalogue inclusion. Confirm the actual product documentation and commercial route for each enquiry.
+Victory's LESSO Vietnam distributor relationship is owner-confirmed. Do not infer exclusive rights, product-specific authorizations, prices, stock, certification or completed project track records. Confirm the actual product documentation and commercial route for each enquiry.

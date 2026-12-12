@@ -11,8 +11,8 @@
       "Contact"
     ],
     "navCta": "Discuss Your Project",
-    "heroTitle": "Pipes &amp; Fittings<br>for <em>Southeast Asia</em> Projects",
-    "heroSub": "China-based product sourcing for contractors and procurement teams, with a focus on Malaysia and Singapore. Share your application, specifications and quantities so products, supporting documents and delivery arrangements can be reviewed.",
+    "heroTitle": "LESSO Pipes &amp; Fittings<br>for <em>Vietnam</em> Projects",
+    "heroSub": "PVC and HDPE project procurement for Vietnamese contractors and purchasing teams. Send your specifications, quantities and delivery requirements for a reviewed quotation.",
     "heroBtns": [
       "Discuss Project Requirements",
       "Explore the Catalogue"
@@ -20,14 +20,14 @@
     "stats": [
       "Catalogue families",
       "Application groups",
-      "Regional focus"
+      "Vietnam focus"
     ],
     "aboutTag": "About",
     "aboutTitle": "Victory<br>Global Materials",
     "aboutPs": [
-      "Victory Global Materials is an independent trading company registered in China, developing pipes and fittings sourcing for Southeast Asia projects.",
-      "Our initial focus is PVC-U and HDPE piping and related products, together with stainless steel ranges, sourced through Chinese suppliers.",
-      "Malaysia is the initial business-development priority, starting with Johor. Singapore procurement enquiries and opportunities elsewhere in Southeast Asia are considered against actual project requirements."
+      "Victory Global Materials is a China-registered independent trading company and distributor of LESSO Vietnam.",
+      "Our primary range is PVC-U and HDPE piping and fittings, with stainless steel sourcing from Chinese suppliers also available for review.",
+      "Vietnam is our primary market, beginning with Ho Chi Minh City. Malaysia and Singapore remain secondary project enquiry markets."
     ],
     "aboutFeatures": [
       [
@@ -85,7 +85,7 @@
     ],
     "partnersTag": "Sourcing references",
     "partnersTitle": "Manufacturer Catalogues",
-    "partnersDesc": "Initial sourcing discussions draw on LESSO PVC/HDPE and Kuanyu stainless steel catalogue references. Manufacturer, model, resale terms and documents must be confirmed for each quotation; no authorized or exclusive distributor status is claimed.",
+    "partnersDesc": "We distribute LESSO Vietnam products and also reference Kuanyu stainless steel catalogues. Confirm the manufacturer, model, product documents, stock and delivery terms for the actual quotation.",
     "contactTag": "Get In Touch",
     "contactTitle": "Discuss Your Project Requirements",
     "contactCompany": "Victory Global Materials",
@@ -93,7 +93,7 @@
     "addressHtml": "1703B-04, Dabaihui Plaza<br>Futian District, Shenzhen<br>Guangdong, China",
     "emailLabel": "Email:",
     "sendEnquiry": "Preview Enquiry →",
-    "footerSub": "China sourcing · Southeast Asia enquiries",
+    "footerSub": "LESSO Vietnam distribution · Project enquiries",
     "footerCopy": "© 2026 Victory Global Materials · Guangdong Shenzhen",
     "viewDetails": "VIEW DETAILS ↗",
     "telephoneLabel": "Telephone:",
@@ -108,17 +108,23 @@
       "Destination country and city"
     ],
     "catalogueNote": "PVC-U, HDPE and stainless steel are the initial sourcing focus. All ten families below are catalogue references; selected models, availability and destination requirements need confirmation.",
-    "detailsNote": "Product detail pages are currently available in English.",
-    "heroEyebrow": "China sourcing · Malaysia & Singapore focus",
-    "destinationPlaceholder": "e.g. Johor Bahru, Malaysia",
-    "messagePlaceholder": "Application, product, specification, quantity and required documents",
+    "detailsNote": "Five priority PVC/HDPE product guides are also available in Vietnamese.",
+    "heroEyebrow": "LESSO Vietnam distributor · Ho Chi Minh City focus",
+    "destinationPlaceholder": "e.g. Ho Chi Minh City, Vietnam",
+    "messagePlaceholder": "Application, product, specification, quantity, required documents and delivery date",
     "marketsTag": "Our regional focus",
-    "marketsTitle": "Malaysia, Singapore<br>and Southeast Asia",
-    "marketsIntro": "Malaysia, starting with Johor, is our initial development priority. Singapore enquiries focus on procurement and documentation requirements.",
+    "marketsTitle": "Vietnam first<br>Regional opportunities",
+    "marketsIntro": "Our primary market is Vietnam, beginning with Ho Chi Minh City. We also welcome project procurement enquiries from Malaysia and Singapore.",
     "marketCards": [
       {
+        "name": "Vietnam",
+        "focus": "Primary market · Ho Chi Minh City",
+        "description": "LESSO PVC and HDPE project procurement. Discuss specifications, quantities, documents and delivery requirements.",
+        "linkText": "Vietnam procurement guide ↗"
+      },
+      {
         "name": "Malaysia",
-        "focus": "Starting with Johor",
+        "focus": "Secondary market · Johor",
         "description": "Discuss your application, specifications, quantities and purchasing route. Product documents and delivery arrangements are reviewed for the actual destination.",
         "linkText": "Malaysia enquiries ↗"
       },
@@ -130,8 +136,10 @@
       }
     ],
     "otherMarketsTitle": "Other Southeast Asia enquiries",
-    "otherMarketsCopy": "Projects in Vietnam and other Southeast Asian markets are welcome for discussion. Tell us the country, city and project requirements; product eligibility and the supply route are reviewed case by case.",
-    "otherMarketsCta": "Discuss another destination ↗"
+    "otherMarketsCopy": "Other Southeast Asian project enquiries are welcome. Tell us the destination and requirements so the supply route can be reviewed.",
+    "otherMarketsCta": "Discuss another destination ↗",
+    "vietnamResourcesTitle": "Vietnam procurement resources",
+    "lessoLink": "LESSO Vietnam distribution ↗"
   },
   "vi": {
     "htmlLang": "vi",
@@ -145,8 +153,8 @@
       "Liên hệ"
     ],
     "navCta": "Trao đổi dự án",
-    "heroTitle": "Ống &amp; Phụ Kiện<br>cho Dự Án <em>Đông Nam Á</em>",
-    "heroSub": "Tìm nguồn sản phẩm từ Trung Quốc cho nhà thầu và đội ngũ mua sắm, tập trung vào Malaysia và Singapore. Chia sẻ ứng dụng, quy cách và số lượng để xem xét sản phẩm, hồ sơ và phương án giao hàng.",
+    "heroTitle": "Ống và phụ kiện LESSO<br>cho dự án tại <em>Việt Nam</em>",
+    "heroSub": "Cung cấp giải pháp tìm nguồn ống PVC, HDPE và phụ kiện cho nhà thầu tại Việt Nam. Gửi quy cách, số lượng và yêu cầu giao hàng để được xem xét báo giá.",
     "heroBtns": [
       "Trao đổi yêu cầu dự án",
       "Khám phá danh mục"
@@ -154,14 +162,14 @@
     "stats": [
       "Dòng trong danh mục",
       "Nhóm ứng dụng",
-      "Khu vực mục tiêu"
+      "Việt Nam"
     ],
     "aboutTag": "Giới thiệu",
     "aboutTitle": "Victory<br>Global Materials",
     "aboutPs": [
-      "Victory Global Materials là công ty thương mại độc lập đăng ký tại Trung Quốc, đang phát triển hoạt động tìm nguồn ống và phụ kiện cho dự án tại Đông Nam Á.",
-      "Trọng tâm ban đầu là ống PVC-U, HDPE và sản phẩm liên quan, cùng các dòng thép không gỉ từ nhà cung cấp Trung Quốc.",
-      "Malaysia là thị trường phát triển ưu tiên, bắt đầu tại Johor. Yêu cầu mua sắm từ Singapore và cơ hội tại các thị trường Đông Nam Á khác được xem xét theo nhu cầu thực tế của dự án."
+      "Victory Global Materials là công ty thương mại đăng ký tại Trung Quốc và là nhà phân phối của LESSO Vietnam.",
+      "Trọng tâm là ống PVC-U, HDPE và phụ kiện cho công trình; đồng thời tiếp nhận yêu cầu tìm nguồn ống thép không gỉ.",
+      "Việt Nam là thị trường trọng điểm, bắt đầu từ Thành phố Hồ Chí Minh. Chúng tôi cũng tiếp nhận yêu cầu dự án tại Malaysia và Singapore."
     ],
     "aboutFeatures": [
       [
@@ -219,7 +227,7 @@
     ],
     "partnersTag": "Tham khảo nguồn hàng",
     "partnersTitle": "Danh Mục Nhà Sản Xuất",
-    "partnersDesc": "Trao đổi ban đầu tham khảo danh mục PVC/HDPE của LESSO và thép không gỉ Kuanyu. Nhà sản xuất, mẫu sản phẩm, điều kiện bán lại và hồ sơ cần xác nhận theo báo giá; không tuyên bố là nhà phân phối được ủy quyền hay độc quyền.",
+    "partnersDesc": "Chúng tôi phân phối sản phẩm LESSO Vietnam và tham khảo danh mục thép không gỉ Kuanyu. Nhà sản xuất, mẫu sản phẩm, hồ sơ, tồn kho và phương án giao hàng được xác nhận theo từng báo giá.",
     "contactTag": "Liên hệ",
     "contactTitle": "Trao Đổi Yêu Cầu Dự Án",
     "contactCompany": "Victory Global Materials",
@@ -227,7 +235,7 @@
     "addressHtml": "1703B-04, Quảng trường Cổng Lớn<br>Quận Phúc Điền, Thâm Quyến<br>Quảng Đông, Trung Quốc",
     "emailLabel": "Email:",
     "sendEnquiry": "Xem trước yêu cầu →",
-    "footerSub": "Nguồn hàng Trung Quốc · Yêu cầu Đông Nam Á",
+    "footerSub": "Phân phối LESSO Vietnam · Báo giá dự án",
     "footerCopy": "© 2026 Victory Global Materials · Quảng Đông Thâm Quyến",
     "viewDetails": "XEM CHI TIẾT ↗",
     "telephoneLabel": "Điện thoại:",
@@ -242,17 +250,23 @@
       "Quốc gia và thành phố giao hàng"
     ],
     "catalogueNote": "Trọng tâm tìm nguồn ban đầu là PVC-U, HDPE và thép không gỉ. Mười dòng dưới đây là thông tin tham khảo; cần xác nhận mẫu sản phẩm, khả năng cung cấp và yêu cầu thị trường đích.",
-    "detailsNote": "Các trang chi tiết sản phẩm hiện có bằng tiếng Anh.",
-    "heroEyebrow": "Nguồn hàng Trung Quốc · Tập trung Malaysia & Singapore",
-    "destinationPlaceholder": "Ví dụ: Johor Bahru, Malaysia",
-    "messagePlaceholder": "Ứng dụng, sản phẩm, quy cách, số lượng và hồ sơ cần thiết",
+    "detailsNote": "Có hướng dẫn tiếng Việt cho năm nhóm sản phẩm PVC/HDPE trọng điểm.",
+    "heroEyebrow": "Nhà phân phối LESSO Vietnam · Tập trung tại TP.HCM",
+    "destinationPlaceholder": "Ví dụ: TP. Hồ Chí Minh, Việt Nam",
+    "messagePlaceholder": "Ứng dụng, sản phẩm, quy cách, số lượng, hồ sơ và ngày giao hàng cần thiết",
     "marketsTag": "Khu vực mục tiêu",
-    "marketsTitle": "Malaysia, Singapore<br>và Đông Nam Á",
-    "marketsIntro": "Malaysia, bắt đầu tại Johor, là ưu tiên phát triển ban đầu. Yêu cầu từ Singapore tập trung vào mua sắm và hồ sơ.",
+    "marketsTitle": "Việt Nam<br>và các thị trường khu vực",
+    "marketsIntro": "Việt Nam là thị trường trọng điểm, bắt đầu tại TP.HCM. Chúng tôi cũng tiếp nhận yêu cầu tại Malaysia và Singapore.",
     "marketCards": [
       {
+        "name": "Việt Nam",
+        "focus": "Thị trường trọng điểm · TP.HCM",
+        "description": "Ống và phụ kiện PVC, HDPE LESSO cho dự án. Trao đổi quy cách, số lượng, hồ sơ và giao hàng.",
+        "linkText": "Hướng dẫn mua hàng tại Việt Nam ↗"
+      },
+      {
         "name": "Malaysia",
-        "focus": "Bắt đầu tại Johor",
+        "focus": "Thị trường thứ cấp · Johor",
         "description": "Trao đổi ứng dụng, quy cách, số lượng và phương án mua hàng. Xem xét hồ sơ và giao hàng theo địa điểm thực tế.",
         "linkText": "Yêu cầu tại Malaysia ↗"
       },
@@ -264,8 +278,10 @@
       }
     ],
     "otherMarketsTitle": "Yêu cầu từ Đông Nam Á khác",
-    "otherMarketsCopy": "Chào đón trao đổi về dự án tại Việt Nam và các thị trường Đông Nam Á khác. Cung cấp quốc gia, thành phố và yêu cầu; xem xét điều kiện sản phẩm và phương án cung cấp theo từng trường hợp.",
-    "otherMarketsCta": "Trao đổi địa điểm khác ↗"
+    "otherMarketsCopy": "Chào đón yêu cầu từ các thị trường Đông Nam Á khác. Vui lòng cung cấp địa điểm và nhu cầu dự án.",
+    "otherMarketsCta": "Trao đổi địa điểm khác ↗",
+    "vietnamResourcesTitle": "Tài liệu mua hàng tại Việt Nam",
+    "lessoLink": "Phân phối LESSO Vietnam ↗"
   },
   "zh": {
     "htmlLang": "zh-CN",
@@ -279,8 +295,8 @@
       "联系我们"
     ],
     "navCta": "沟通项目需求",
-    "heroTitle": "管材与配件<br>面向<em>东南亚工程</em>",
-    "heroSub": "为承包商与采购团队对接中国产品来源，重点关注马来西亚与新加坡。请提供用途、规格和数量，以便核对产品、支持文件及交付安排。",
+    "heroTitle": "联塑 LESSO 管材与配件<br>面向<em>越南工程</em>",
+    "heroSub": "为越南承包商及采购团队提供 PVC、HDPE 管材配件采购支持。请提供规格、数量、交付要求，以便核对后报价。",
     "heroBtns": [
       "沟通项目需求",
       "浏览产品目录"
@@ -288,14 +304,14 @@
     "stats": [
       "目录系列",
       "应用类别",
-      "区域重点"
+      "越南重点"
     ],
     "aboutTag": "关于我们",
     "aboutTitle": "纬特利<br>环球建材",
     "aboutPs": [
-      "纬特利环球建材是一家在中国注册的独立贸易公司，正在发展面向东南亚项目的管材与配件采购业务。",
-      "初期重点为来自中国供应商的 PVC-U、HDPE 管材及相关产品，以及不锈钢系列。",
-      "马来西亚是初期业务发展重点，从柔佛州起步。新加坡采购询盘及其他东南亚市场机会，均按实际项目需求评估。"
+      "Victory Global Materials 是一家在中国注册的独立贸易公司，也是 LESSO Vietnam 的经销商。",
+      "主要面向 PVC-U、HDPE 管材和配件，并接受中国供应商不锈钢产品的采购询盘。",
+      "越南为优先市场，从胡志明市起步；马来西亚及新加坡仍接受项目采购询盘。"
     ],
     "aboutFeatures": [
       [
@@ -353,7 +369,7 @@
     ],
     "partnersTag": "采购参考",
     "partnersTitle": "制造商产品目录",
-    "partnersDesc": "初期沟通参考联塑 LESSO 的 PVC/HDPE 及宽裕 Kuanyu 的不锈钢目录。制造商、型号、转售条件和文件需逐次确认；不宣称获得授权或独家经销资格。",
+    "partnersDesc": "我们经销 LESSO Vietnam 产品，同时参考宽裕 Kuanyu 不锈钢目录。具体制造商、型号、文件、库存和交付条件按实际报价确认。",
     "contactTag": "联系我们",
     "contactTitle": "沟通您的项目需求",
     "contactCompany": "纬特利环球建材",
@@ -361,7 +377,7 @@
     "addressHtml": "中国广东深圳市福田区<br>大百汇广场1703B-04<br>",
     "emailLabel": "邮箱：",
     "sendEnquiry": "预览询盘 →",
-    "footerSub": "中国采购 · 东南亚项目询盘",
+    "footerSub": "LESSO Vietnam 经销 · 工程采购询盘",
     "footerCopy": "© 2026 广东深圳纬特利环球建材",
     "viewDetails": "查看详情 ↗",
     "telephoneLabel": "电话：",
@@ -376,17 +392,23 @@
       "目的地国家与城市"
     ],
     "catalogueNote": "初期采购重点为 PVC-U、HDPE 及不锈钢。以下十个系列为目录参考，具体型号、供货情况和目的地要求需另行确认。",
-    "detailsNote": "产品详情页目前提供英文版本。",
-    "heroEyebrow": "中国采购 · 重点关注马来西亚与新加坡",
-    "destinationPlaceholder": "例如：马来西亚新山",
-    "messagePlaceholder": "用途、产品、规格、数量及所需文件",
+    "detailsNote": "五类重点 PVC/HDPE 产品提供越南语指南。",
+    "heroEyebrow": "LESSO Vietnam 经销商 · 胡志明市重点",
+    "destinationPlaceholder": "例如：越南胡志明市",
+    "messagePlaceholder": "用途、产品、规格、数量、所需文件及交付日期",
     "marketsTag": "区域重点",
-    "marketsTitle": "马来西亚、新加坡<br>及东南亚",
-    "marketsIntro": "马来西亚是初期业务发展重点，从柔佛州起步。新加坡询盘着重沟通采购与文件要求。",
+    "marketsTitle": "越南优先<br>区域市场机会",
+    "marketsIntro": "以越南胡志明市为重点，继续接受马来西亚及新加坡项目询盘。",
     "marketCards": [
       {
+        "name": "越南",
+        "focus": "重点市场 · 胡志明市",
+        "description": "联塑 PVC、HDPE 项目采购，沟通规格、数量、文件及交付要求。",
+        "linkText": "越南采购指南 ↗"
+      },
+      {
         "name": "马来西亚",
-        "focus": "从柔佛州起步",
+        "focus": "次要市场 · 柔佛州",
         "description": "沟通用途、规格、数量与采购路线，按实际目的地核对产品文件及交付安排。",
         "linkText": "马来西亚项目询盘 ↗"
       },
@@ -398,7 +420,9 @@
       }
     ],
     "otherMarketsTitle": "其他东南亚项目询盘",
-    "otherMarketsCopy": "欢迎沟通越南及其他东南亚市场的项目。请提供国家、城市与项目需求；产品准入及供货路线按具体情况评估。",
-    "otherMarketsCta": "沟通其他目的地 ↗"
+    "otherMarketsCopy": "欢迎其他东南亚地区的工程采购询盘，请提供目的地及项目要求。",
+    "otherMarketsCta": "沟通其他目的地 ↗",
+    "vietnamResourcesTitle": "越南采购资料",
+    "lessoLink": "联塑越南经销业务 ↗"
   }
 }
