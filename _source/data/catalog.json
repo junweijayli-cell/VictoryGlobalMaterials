@@ -869,6 +869,10 @@
     {
       "name": "Kuanyu Stainless Steel",
       "image": "assets/KUANYU%20STAINLESS%20STEEL%20LOGO.png"
+    },
+    {
+      "name": "Zhongcai (中财)",
+      "image": "assets/Zhongcai%20Pipe.png"
     }
   ],
   "markets": [
