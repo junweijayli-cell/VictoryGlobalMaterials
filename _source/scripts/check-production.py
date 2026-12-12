@@ -44,12 +44,15 @@ for page in pages:
         counterpart=BeautifulSoup(target.read_text(encoding='utf-8'),'html.parser')
         assert expected in [a['href'] for a in counterpart.select('link[rel="alternate"][hreflang]')], relative
     assert soup.select_one('a[href="tel:+8618664333510"]')
+    assert soup.select_one('a[href="mailto:victoryglobalmaterials@gmail.com"]')
+    assert 'info'+'@victory-global.cn' not in str(soup)
     for script in soup.select('script[type="application/ld+json"]'):
         graph = json.loads(script.string)['@graph']
         for entity in graph:
             assert entity['@type'] != 'LocalBusiness'
             if entity['@type'] == 'Organization':
                 assert 'areaServed' not in entity
+                assert entity['email']=='victoryglobalmaterials@gmail.com'
                 assert entity['contactPoint'][0]['telephone']=='+6585259379' and entity['contactPoint'][0]['url']=='https://wa.me/6585259379'
             if entity['@type'] == 'Product':
                 assert not {'offers', 'review', 'aggregateRating', 'brand', 'manufacturer'} & entity.keys()
@@ -76,7 +79,7 @@ for page in pages:
 home = BeautifulSoup((root/'index.html').read_text(encoding='utf-8'), 'html.parser')
 assert 'LESSO Vietnam' in home.get_text(' ') and 'Vietnam' in home.h1.get_text()
 form = home.select_one('form')
-assert form['action'] == 'https://formsubmit.co/info@victory-global.cn' and form['method'] == 'post'
+assert form['action'] == 'https://formsubmit.co/victoryglobalmaterials@gmail.com' and form['method'] == 'post'
 assert form.select_one('[name="_next"]')['value'] == origin+'/thank-you.html'
 assert form.select_one('[name="_captcha"]')['value'] == 'false'
 assert form.select_one('[name="_honey"]').has_attr('hidden')
