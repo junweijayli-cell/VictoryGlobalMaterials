@@ -14,33 +14,43 @@ parser.add_argument('--base', help='Optional local or live HTTP origin; performs
 args = parser.parse_args()
 root = Path(args.root).resolve()
 origin = 'https://victoryglobalmaterials.com'
-pages = [root/'index.html', root/'thank-you.html', *sorted((root/'products').glob('*.html')), *sorted((root/'markets').glob('*.html'))]
-assert len(pages) == 14
+pages = [root/'index.html', root/'thank-you.html', root/'lesso-vietnam.html', *sorted((root/'products').glob('*.html')), *sorted((root/'markets').glob('*.html')), *sorted((root/'vi').rglob('*.html'))]
+assert len(pages) == 28, len(pages)
 assets, titles, descriptions = set(), set(), set()
-public_remote_links = {'https://wa.me/6589736956', 'https://www.pub.gov.sg/Professionals/Requirements/Water-Supply-Services/Water-Fittings'}
+public_remote_links = {'https://wa.me/6585259379', 'https://www.pub.gov.sg/Professionals/Requirements/Water-Supply-Services/Water-Fittings','https://vn.lesso.com/en','https://vn.lesso.com/'}
 for page in pages:
     soup = BeautifulSoup(page.read_text(encoding='utf-8'), 'html.parser')
     assert soup.html['data-mode'] == 'production'
-    assert soup.html['lang'] == 'en' and len(soup.select('h1')) == 1
+    relative = page.relative_to(root).as_posix()
+    assert soup.html['lang'] == ('vi' if relative.startswith('vi/') else 'en') and len(soup.select('h1')) == 1
     assert not soup.select('.beta-banner')
     assert not re.search(r'beta preview|local sample|simulated|preview complete|no enquiry has been sent|sample form', soup.get_text(' '), re.I)
-    assert not re.search(r'zalo|wa\.me/8618664333510|Vietnam projects|nationwide logistics', str(soup), re.I)
-    expected = origin+'/' + ('' if page.name == 'index.html' else page.relative_to(root).as_posix())
+    assert not re.search(r'89736956|wa\.me/8618664333510|nationwide logistics', str(soup), re.I)
+    expected = origin+'/' + (relative.removesuffix('index.html') if page.name == 'index.html' else relative)
     assert soup.select_one('link[rel="canonical"]')['href'] == expected
     assert soup.select_one('meta[property="og:url"]')['content'] == expected
     assert soup.select_one('meta[name="robots"]')['content'] == ('noindex, follow' if page.name == 'thank-you.html' else 'index, follow')
     title, description = soup.title.get_text(), soup.select_one('meta[name="description"]')['content']
-    assert title not in titles and description not in descriptions
+    assert title not in titles and description not in descriptions, relative
     titles.add(title)
     descriptions.add(description)
     assert soup.select_one('script[src$="assets/analytics.js"]')
-    assert all(a['href'] == 'https://wa.me/6589736956' for a in soup.select('a[href*="wa.me"]'))
+    assert soup.select('a[href*="wa.me"]') and all(a['href'] == 'https://wa.me/6585259379' for a in soup.select('a[href*="wa.me"]'))
+    for alternate in soup.select('link[rel="alternate"][hreflang]'):
+        assert alternate['href'].startswith(origin+'/')
+        target = root/(urllib.parse.urlsplit(alternate['href']).path.lstrip('/') or 'index.html')
+        if target.is_dir(): target=target/'index.html'
+        assert target.is_file(), alternate['href']
+        counterpart=BeautifulSoup(target.read_text(encoding='utf-8'),'html.parser')
+        assert expected in [a['href'] for a in counterpart.select('link[rel="alternate"][hreflang]')], relative
     assert soup.select_one('a[href="tel:+8618664333510"]')
     for script in soup.select('script[type="application/ld+json"]'):
         graph = json.loads(script.string)['@graph']
         for entity in graph:
             assert entity['@type'] != 'LocalBusiness'
-            if entity['@type'] == 'Organization': assert 'areaServed' not in entity
+            if entity['@type'] == 'Organization':
+                assert 'areaServed' not in entity
+                assert entity['contactPoint'][0]['telephone']=='+6585259379' and entity['contactPoint'][0]['url']=='https://wa.me/6585259379'
             if entity['@type'] == 'Product':
                 assert not {'offers', 'review', 'aggregateRating', 'brand', 'manufacturer'} & entity.keys()
                 assert entity['name'] == soup.h1.get_text()
@@ -64,6 +74,7 @@ for page in pages:
         if element.name == 'img': assert 'alt' in element.attrs
 
 home = BeautifulSoup((root/'index.html').read_text(encoding='utf-8'), 'html.parser')
+assert 'LESSO Vietnam' in home.get_text(' ') and 'Vietnam' in home.h1.get_text()
 form = home.select_one('form')
 assert form['action'] == 'https://formsubmit.co/info@victory-global.cn' and form['method'] == 'post'
 assert form.select_one('[name="_next"]')['value'] == origin+'/thank-you.html'
@@ -73,6 +84,12 @@ assert form.select_one('#enquiry-destination').has_attr('required')
 assert form.select_one('button').get_text() == 'Send Enquiry →'
 for field in form.select('input:not([type="hidden"]):not([hidden]),textarea'):
     assert home.find('label',attrs={'for':field['id']})
+vi_home=BeautifulSoup((root/'vi/index.html').read_text(encoding='utf-8'),'html.parser')
+vi_form=vi_home.select_one('form')
+assert vi_form['action']==form['action'] and vi_form['method']=='post'
+assert vi_form.select_one('[name="_next"]')['value']==origin+'/thank-you.html'
+for field in vi_form.select('input:not([type="hidden"]):not([hidden]),textarea'):
+    assert vi_home.find('label',attrs={'for':field['id']}) and field.has_attr('required')
 runtime = (root/'assets/catalog.js').read_text(encoding='utf-8')
 payload = json.loads(runtime.split(' = ',1)[1].strip().removesuffix(';'))
 assert payload['mode'] == 'production'
@@ -86,10 +103,11 @@ assert "if (data.mode !== 'production')" in (root/'assets/site.js').read_text(en
 assert "html[data-mode=\"production\"]{--beta-height:0px}" in (root/'assets/beta.css').read_text(encoding='utf-8')
 analytics = (root/'assets/analytics.js').read_text(encoding='utf-8')
 assert 'G-G62KT54MPQ' in analytics and 'location.hostname' in analytics
+assert all(event in analytics for event in ('whatsapp_click','email_click','enquiry_form_submit','enquiry_confirmation'))
 locations = [e.text for e in ET.parse(root/'sitemap.xml').findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
-assert len(locations) == len(set(locations)) == 13 and origin+'/' in locations
+assert len(locations) == len(set(locations)) == len(pages)-1 and origin+'/' in locations
 assert not any('thank-you' in loc or 'review' in loc for loc in locations)
-assert all((root/(urllib.parse.urlsplit(loc).path.lstrip('/') or 'index.html')).is_file() for loc in locations)
+assert all((root/(urllib.parse.urlsplit(loc).path.lstrip('/') + ('index.html' if urllib.parse.urlsplit(loc).path.endswith('/') else ''))).is_file() for loc in locations)
 robots = (root/'robots.txt').read_text()
 assert not re.search(r'Disallow:\s*/\s*(?:\n|$)',robots)
 assert 'Sitemap: '+origin+'/sitemap.xml' in robots
@@ -108,6 +126,7 @@ if args.base:
         if relative.endswith('.html'):
             live = BeautifulSoup(body,'html.parser')
             assert live.html.get('data-mode') == 'production', 'Old page still served: '+relative
+            assert live.select('a[href*="wa.me"]') and all(a['href']=='https://wa.me/6585259379' for a in live.select('a[href*="wa.me"]')), relative
         fetches += 1
     for private in ['review.html','_source/data/catalog.json','.preview/readability-report.json']:
         try:

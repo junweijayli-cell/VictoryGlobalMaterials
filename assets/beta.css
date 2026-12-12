@@ -27,6 +27,10 @@ nav .logo-sub{font-size:10px;line-height:1.4;letter-spacing:.08em;color:#dbe5f0}
 .has-js .cat-tabs{display:flex}
 .lang-switcher{display:none}
 .has-js .lang-switcher{display:flex}
+html[lang="vi"] .detail-main .detail-panel{margin-top:24px}
+html[lang="vi"] .detail-main .contact-form{max-width:780px;margin:20px 0}
+html[lang="vi"] .detail-main .contact-form label{color:#172b42}
+html[lang="vi"] .detail-main .contact-form input:not([type="hidden"]),html[lang="vi"] .detail-main .contact-form textarea{color:#172b42;background:#fff;border:1px solid #a6b0bd}
 .product-card{height:100%;display:flex;flex-direction:column;cursor:auto}
 .product-card .product-info{flex:1;display:flex;flex-direction:column}
 .product-card .product-name{font-size:1.16rem}

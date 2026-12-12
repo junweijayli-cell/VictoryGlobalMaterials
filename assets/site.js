@@ -32,7 +32,7 @@
     const subs = document.querySelectorAll('.logo .logo-sub');
     if (subs[0]) subs[0].textContent = t.brandSub;
     if (subs[1]) subs[1].textContent = t.footerSub;
-    nav.querySelectorAll('.nav-links a').forEach((el, i) => el.textContent = t.nav[i]);
+    nav.querySelectorAll('.nav-links a').forEach((el, i) => { if (t.nav[i]) el.textContent = t.nav[i]; });
     text('.nav-cta', t.navCta);
     home.querySelector('h1').innerHTML = t.heroTitle;
     text('.hero-sub', t.heroSub);
@@ -89,7 +89,7 @@
     });
     text('#preview-form-note', t.previewNote);
     document.querySelectorAll('[data-form-label]').forEach(el => el.textContent = t.formLabels[Number(el.dataset.formLabel)]);
-    document.querySelectorAll('.contact-form input:not([name="destination"])').forEach(el => el.placeholder = t.formLabels[Number(document.querySelector(`label[for="${el.id}"]`).dataset.formLabel)]);
+    document.querySelectorAll('.contact-form input:not([name="destination"])').forEach(el => { const label = document.querySelector(`label[for="${el.id}"]`); if(label) el.placeholder = t.formLabels[Number(label.dataset.formLabel)]; });
     document.getElementById('enquiry-destination').placeholder = t.destinationPlaceholder;
     document.getElementById('enquiry-message').placeholder = t.messagePlaceholder;
     text('.contact-form button', t.sendEnquiry);
@@ -106,7 +106,7 @@
     document.querySelectorAll('.lang-btn').forEach(button => button.addEventListener('click', () => setLanguage(button.dataset.lang)));
     let lang = 'en';
     try { lang = localStorage.getItem(languageStorageKey) || 'en'; } catch { /* English stays the default. */ }
-    setLanguage(lang);
+    setLanguage(lang==='zh'?'zh':'en');
     document.querySelectorAll('.cat-tab').forEach(button => button.addEventListener('click', () => {
       document.querySelectorAll('.cat-tab').forEach(tab => {
         const active = tab === button;
@@ -138,6 +138,12 @@
         rotator.alt = slides[index].name;
       }, 5000);
     }
+  }
+  const vietnamForm = document.getElementById('vn-message');
+  if(vietnamForm) {
+    const product = data.products.find(p=>p.key===new URLSearchParams(location.search).get('product'));
+    if(product) vietnamForm.value = `Sản phẩm: ${product.locale.vi.name}\nỨng dụng: \nQuy cách: \nSố lượng: \nHồ sơ: \nNgày cần hàng: `;
+    if(data.mode!=='production') vietnamForm.form.addEventListener('submit',event=>{event.preventDefault();location.assign('../thank-you.html');});
   }
   // Only hide filtered categories after the interactive controls are initialized.
   document.documentElement.classList.add('has-js');
