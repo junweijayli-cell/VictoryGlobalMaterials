@@ -83,8 +83,14 @@ assert form['action'] == 'https://formsubmit.co/victoryglobalmaterials@gmail.com
 assert form.select_one('[name="_next"]')['value'] == origin+'/thank-you.html'
 def check_spam_protection(form):
     assert form and form['action'] == 'https://formsubmit.co/victoryglobalmaterials@gmail.com'
-    # FormSubmit enables CAPTCHA by default; never turn it off.
-    assert not form.select_one('[name="_captcha"][value="false"]')
+    # Use the provider's challenge-free filtering rather than interactive CAPTCHA.
+    captcha = form.select('input[name="_captcha"]')
+    assert len(captcha) == 1 and captcha[0]['type'] == 'hidden' and captcha[0]['value'] == 'false'
+    blacklist = form.select('input[name="_blacklist"]')
+    assert len(blacklist) == 1 and blacklist[0]['type'] == 'hidden'
+    phrases = [phrase.strip() for phrase in blacklist[0]['value'].split(',')]
+    assert 1 <= len(phrases) <= 20 and all(phrases) and len(phrases) == len(set(phrases))
+    assert 'buy backlinks' in phrases and 'casino welcome bonus' in phrases
     traps = form.select('input[name="_honey"]')
     assert len(traps) == 1
     trap = traps[0]
