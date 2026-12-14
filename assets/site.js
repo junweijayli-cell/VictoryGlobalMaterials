@@ -2,6 +2,16 @@
   'use strict';
   const data = window.VGM_CATALOG;
   if (!data) return;
+  // Stop filled bot traps before the form or contact analytics can run.
+  // FormSubmit also checks the honeypot when a submission reaches its servers.
+  document.addEventListener('submit', event => {
+    if (!event.target.matches('.contact-form')) return;
+    const trap = event.target.elements.namedItem('_honey');
+    if (trap && trap.value !== '') {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+    }
+  }, true);
   const languageStorageKey = data.mode === 'production' ? 'vgmLanguage' : 'vgmBetaLanguage';
   const nav = document.getElementById('siteNav');
   const toggle = nav?.querySelector('.nav-toggle');
@@ -89,7 +99,7 @@
     });
     text('#preview-form-note', t.previewNote);
     document.querySelectorAll('[data-form-label]').forEach(el => el.textContent = t.formLabels[Number(el.dataset.formLabel)]);
-    document.querySelectorAll('.contact-form input:not([name="destination"])').forEach(el => { const label = document.querySelector(`label[for="${el.id}"]`); if(label) el.placeholder = t.formLabels[Number(label.dataset.formLabel)]; });
+    document.querySelectorAll('.contact-form input:not([name="destination"])').forEach(el => { const label = document.querySelector(`label[for="${el.id}"]`); if(label?.hasAttribute('data-form-label')) el.placeholder = t.formLabels[Number(label.dataset.formLabel)]; });
     document.getElementById('enquiry-destination').placeholder = t.destinationPlaceholder;
     document.getElementById('enquiry-message').placeholder = t.messagePlaceholder;
     text('.contact-form button', t.sendEnquiry);

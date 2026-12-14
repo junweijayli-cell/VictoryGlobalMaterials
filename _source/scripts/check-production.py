@@ -81,8 +81,19 @@ assert 'LESSO Vietnam' in home.get_text(' ') and 'Vietnam' in home.h1.get_text()
 form = home.select_one('form')
 assert form['action'] == 'https://formsubmit.co/victoryglobalmaterials@gmail.com' and form['method'] == 'post'
 assert form.select_one('[name="_next"]')['value'] == origin+'/thank-you.html'
-assert form.select_one('[name="_captcha"]')['value'] == 'false'
-assert form.select_one('[name="_honey"]').has_attr('hidden')
+def check_spam_protection(form):
+    assert form and form['action'] == 'https://formsubmit.co/victoryglobalmaterials@gmail.com'
+    # FormSubmit enables CAPTCHA by default; never turn it off.
+    assert not form.select_one('[name="_captcha"][value="false"]')
+    traps = form.select('input[name="_honey"]')
+    assert len(traps) == 1
+    trap = traps[0]
+    assert trap['type'] == 'text' and trap.get('value', '') == ''
+    assert trap['tabindex'] == '-1' and trap['autocomplete'] == 'off'
+    assert not trap.has_attr('required') and not trap.has_attr('disabled')
+    assert trap.find_parent(class_='enquiry-trap')['aria-hidden'] == 'true'
+
+check_spam_protection(form)
 assert form.select_one('#enquiry-destination').has_attr('required')
 assert form.select_one('button').get_text() == 'Send Enquiry →'
 for field in form.select('input:not([type="hidden"]):not([hidden]),textarea'):
@@ -91,8 +102,10 @@ vi_home=BeautifulSoup((root/'vi/index.html').read_text(encoding='utf-8'),'html.p
 vi_form=vi_home.select_one('form')
 assert vi_form['action']==form['action'] and vi_form['method']=='post'
 assert vi_form.select_one('[name="_next"]')['value']==origin+'/thank-you.html'
+check_spam_protection(vi_form)
 for field in vi_form.select('input:not([type="hidden"]):not([hidden]),textarea'):
-    assert vi_home.find('label',attrs={'for':field['id']}) and field.has_attr('required')
+    assert vi_home.find('label',attrs={'for':field['id']})
+    if field['name'] != '_honey': assert field.has_attr('required')
 runtime = (root/'assets/catalog.js').read_text(encoding='utf-8')
 payload = json.loads(runtime.split(' = ',1)[1].strip().removesuffix(';'))
 assert payload['mode'] == 'production'
@@ -130,6 +143,8 @@ if args.base:
             live = BeautifulSoup(body,'html.parser')
             assert live.html.get('data-mode') == 'production', 'Old page still served: '+relative
             assert live.select('a[href*="wa.me"]') and all(a['href']=='https://wa.me/6585259379' for a in live.select('a[href*="wa.me"]')), relative
+            if relative in ('index.html', 'vi/index.html'):
+                check_spam_protection(live.select_one('form.contact-form'))
         fetches += 1
     for private in ['review.html','_source/data/catalog.json','.preview/readability-report.json']:
         try:
