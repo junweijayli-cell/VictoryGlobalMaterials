@@ -22,3 +22,7 @@ GitHub Pages excludes `_source` and maintenance files through `_config.yml`. Loc
 Both enquiry forms use FormSubmit with recipient `victoryglobalmaterials@gmail.com` and redirect to the custom-domain thank-you page. A new recipient may need first-submission email confirmation from FormSubmit before delivery is active. The existing analytics property is initialized only on the production domain; events record contact clicks, form submission and confirmation page visits without sending form data. The thank-you page remains noindex; indexable pages are included in the sitemap. Reciprocal hreflang links connect the English and Vietnamese equivalents.
 
 Victory's LESSO Vietnam distributor relationship is owner-confirmed. Do not infer exclusive rights, product-specific authorizations, prices, stock, certification or completed project track records. Confirm the actual product documentation and commercial route for each enquiry.
+
+### Enquiry spam protection
+
+Both forms share a visually hidden, non-focusable `_honey` text field. The browser blocks submissions that fill this field; FormSubmit independently discards submissions with a populated honeypot. FormSubmit's default reCAPTCHA screening is enabled. The recipient and thank-you redirect are unchanged. CAPTCHA can require a visitor to verify they are human; it is an extra layer for bots that skip the honeypot. See [FormSubmit documentation](https://formsubmit.co/documentation).

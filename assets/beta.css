@@ -43,6 +43,7 @@ html[lang="vi"] .detail-main .contact-form input:not([type="hidden"]),html[lang=
 .contact-info p{margin-bottom:15px;line-height:1.65}
 .contact-info a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}
 .contact-form label{font-size:13px;font-weight:700;margin-bottom:-7px}
+.contact-form .enquiry-trap{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);pointer-events:none}
 .preview-form-note{background:#fff4df;border:1px solid #ead2a6;border-radius:8px;padding:13px;font-size:13px;line-height:1.6;color:#614317}
 footer{gap:28px;flex-wrap:wrap}
 .footer-contact{display:flex;flex-direction:column;gap:9px;color:#e3eaf1;font-size:12px;line-height:1.5}

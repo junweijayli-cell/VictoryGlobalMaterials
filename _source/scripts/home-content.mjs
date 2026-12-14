@@ -1,3 +1,5 @@
+import { enquiryProtection } from './enquiry-protection.mjs';
+
 export function homeContent({ catalog, ui, escape, nav, contactBlock, footer, production = false }) {
   const t = ui.en;
   const plain = (tag, key, className = '') => `<${tag}${className ? ` class="${className}"` : ''} data-ui="${key}">${escape(t[key])}</${tag}>`;
@@ -7,7 +9,7 @@ export function homeContent({ catalog, ui, escape, nav, contactBlock, footer, pr
     ['company', 2, 'text', 'organization', true], ['destination', 4, 'text', 'off', true]
   ];
   const formAction = production ? `https://formsubmit.co/${catalog.company.email}` : 'thank-you.html';
-  const deliveryFields = production ? `<input type="hidden" name="_subject" value="New enquiry from Victory Global Materials website"><input type="hidden" name="_next" value="${catalog.canonicalOrigin}/thank-you.html"><input type="hidden" name="_captcha" value="false"><input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>` : '';
+  const deliveryFields = (production ? `<input type="hidden" name="_subject" value="New enquiry from Victory Global Materials website"><input type="hidden" name="_next" value="${catalog.canonicalOrigin}/thank-you.html">` : '') + enquiryProtection('Leave this field empty');
   return {
     HOME_NAV: nav('', true),
     HOME_HERO: `<div class="hero-bg"></div><div class="hero-grid"></div><div class="hero-content">${plain('p', 'heroEyebrow', 'section-tag hero-eyebrow')}<h1>${t.heroTitle}</h1><p class="hero-sub">${escape(t.heroSub)}</p><div class="hero-btns"><a class="btn-primary" href="#contact">${escape(t.heroBtns[0])}</a><a class="btn-outline" href="#products">${escape(t.heroBtns[1])}</a></div></div><div class="hero-media"><div class="hero-media-card" aria-label="Product image carousel"><img class="hero-rotator" id="heroRotator" src="assets/img_c584a177eb.jpg" alt="HDPE water supply pipe catalogue reference" width="800" height="600" fetchpriority="high" decoding="async"></div></div><div class="hero-stats">${['10', '4', 'VN'].map((value, i) => `<div class="stat"><div class="stat-num">${value}</div><div class="stat-label">${escape(t.stats[i])}</div></div>`).join('')}</div>`,
